@@ -12,7 +12,7 @@ $ git clone https://github.com/DT42/dt42-tech-blog.git
 $ cd dt42-tech-blog
 $ npm install
 $ hexo new foo-bar
-$ vim sources/_posts/foo-bar.md
+$ vim source/_posts/foo-bar.md
 ```
 
 ## Preview blog
