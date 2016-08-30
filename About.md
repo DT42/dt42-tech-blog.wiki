@@ -6,7 +6,8 @@
 # dt42 tech blog is powered by hexo
 # global install or local install (ensure hexo is in PATH)
 $ sudo npm install hexo-cli -g  # global install
-$ npm install hexo-cli  # local install
+$ npm install hexo-cli --save # local install
+$ npm install hexo-deployer-git --save # for deploying generated website via git
 
 $ git clone https://github.com/DT42/dt42-tech-blog.git
 $ cd dt42-tech-blog
